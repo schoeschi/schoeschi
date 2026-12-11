@@ -51,6 +51,7 @@ I'm currently doing my apprenticeship in the 2nd year as [Informatiker Fachricht
 
 * <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/250px-PHP-logo.svg.png" style="width: 15px; height: auto;" alt="PHP logo"> PHP
 * <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/C-Sharp_Logo.svg/250px-C-Sharp_Logo.svg.png" style="width: 15px; height: auto;" alt="C# logo"> C#
+* <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Go_Logo_Blue.svg" style="width: 15px; height: auto;" alt="Golang logo"> Go
 
 ### Most used languages on GitHub
 
